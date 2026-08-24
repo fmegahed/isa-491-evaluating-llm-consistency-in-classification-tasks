@@ -1,0 +1,10 @@
+.Rproj.user/
+.Rhistory
+.RData
+renv/library/
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
+.DS_Store
+Thumbs.db
